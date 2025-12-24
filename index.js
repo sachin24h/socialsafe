@@ -1,0 +1,1 @@
+// Consolidating into index.html to avoid JSX parsing issues in vanilla browser environments.
